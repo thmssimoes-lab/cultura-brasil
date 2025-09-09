@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brazilian Cyber-Zine Recipes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>✖ CULTURA BRASIL ✖</h1>
+
+    <!-- Search bar -->
+    <div class="search-wrapper">
+      <input type="text" placeholder="SEARCH RECIPES ✖" id="searchBar">
+      <button id="searchBtn">FIND</button>
+    </div>
+  </header>
+
+  <!-- Trending Carousel -->
+  <section class="trending animate">
+  <h2>Trending Now</h2>
+  <div class="carousel" id="trendingCarousel">
+    <article class="carousel-card" data-title="feijoada">
+      <img src="feijoada.jpg"/>
+      <h3>Feijoada</h3>
+    </article>
+    <article class="carousel-card" data-title="pão de queijo">
+      <img src="pao-de-queijo.jpg"/>
+      <h3>Pão de Queijo</h3>
+    </article>
+    <article class="carousel-card" data-title="brigadeiro">
+      <img src="brigadeiro.jpg"/>
+      <h3>Brigadeiro</h3>
+    </article>
+  </div>
+</section>
+
+
+  <!-- Explore by Category -->
+  <section class="recipes animate">
+
+    <h3>Main Dishes</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card animate" data-title="feijoada">
+        <img src="feijoada.jpg" alt="Feijoada">
+        <h3>Feijoada</h3>
+        <p>A hearty black bean and pork stew.</p>
+        <button class="save-btn" data-recipe="Feijoada">SAVE</button>
+      </article>
+      <article class="recipe-card animate" data-title="feijoada">
+        <img src="moqueca.jpg" alt="Moqueca">
+        <h3>Moqueca</h3>
+        <p>A flavorful seafood stew with coconut milk.</p>
+        <button class="save-btn" data-recipe="Feijoada">SAVE</button>
+      </article>
+    </div>
+<!-- More button -->
+  <div class="more-btn-wrapper">
+    <button class="more-btn">✖ More Main Dishes ✖</button>
+  </div>
+</section>
+  <section class="recipes animate">
+<h3>Snacks</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card animate" data-title="coxinha">
+        <img src="coxinha.jpg" alt="Coxinha">
+        <h3><a href="coxinha.html">Coxinha</a></h3>
+        <p>Crispy dough filled with shredded chicken.</p>
+        <button class="save-btn" data-recipe="Coxinha">SAVE</button>
+      </article>
+      <article class="recipe-card animate" data-title="pão de queijo">
+        <img src="pao-de-queijo.jpg" alt="Pão de Queijo">
+        <h3>Pão de Queijo</h3>
+        <p>Chewy Brazilian cheese bread.</p>
+        <button class="save-btn" data-recipe="Pão de Queijo">SAVE</button>
+      </article>
+       </div>
+<!-- More button -->
+  <div class="more-btn-wrapper">
+    <button class="more-btn">✖ More Snacks ✖</button>
+  </div>
+</section>
+  <section class="recipes animate">
+    <h3>Desserts</h3>
+    <div class="recipe-grid">
+      <article class="recipe-card animate" data-title="brigadeiro">
+        <img src="brigadeiro.jpg" alt="Brigadeiro">
+        <h3>Brigadeiro</h3>
+        <p>Brazil’s favorite chocolate truffles.</p>
+        <button class="save-btn" data-recipe="Brigadeiro">SAVE</button>
+      </article>
+      <article class="recipe-card animate" data-title="brigadeiro">
+        <img src="pudin.png" alt="Pudding">
+        <h3>Brazilian Pudding</h3>
+        <p>a baked condensed milk custard.</p>
+        <button class="save-btn" data-recipe="Brigadeiro">SAVE</button>
+      </article>
+    </div>
+    <!-- More button -->
+  <div class="more-btn-wrapper">
+    <button class="more-btn">✖ More Deserts ✖</button>
+  </div>
+</section>
+  <section class="recipes animate">
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 CULTURA BRASIL | Authentic Brazilian Recipes</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
